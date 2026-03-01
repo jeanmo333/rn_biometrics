@@ -1,0 +1,16 @@
+export const Colors = {
+  primary: '#1A56DB',
+  primaryDark: '#1044B2',
+  success: '#0E9F6E',
+  danger: '#E02020',
+  warning: '#FF8800',
+  background: '#F9FAFB',
+  surface: '#FFFFFF',
+  border: '#E5E7EB',
+  textPrimary: '#111827',
+  textSecondary: '#6B7280',
+  textDisabled: '#D1D5DB',
+  pinDot: '#1A56DB',
+  pinDotEmpty: '#E5E7EB',
+  overlay: 'rgba(0,0,0,0.55)',
+};
